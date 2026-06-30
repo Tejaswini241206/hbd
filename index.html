@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday N ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- INTRO SCREEN -->
+
+    <section id="intro">
+
+        <div class="intro-content">
+
+            <h3>❤️</h3>
+
+            <h1>Every Love Story<br>Has A Beginning...</h1>
+
+            <p>Click Anywhere</p>
+
+        </div>
+
+    </section>
+
+    <!-- LOADING -->
+
+    <section id="loading">
+
+        <h2>Decrypting Memories...</h2>
+
+        <div class="progress">
+
+            <div class="bar"></div>
+
+        </div>
+
+    </section>
+
+    <!-- LOCK SCREEN -->
+
+    <section id="lock">
+
+        <div class="atm">
+
+            <h2>Private Birthday Surprise</h2>
+
+            <p>Enter PIN</p>
+
+            <div id="dots">○ ○ ○ ○</div>
+
+            <div class="keys">
+
+                <button onclick="press(1)">1</button>
+                <button onclick="press(2)">2</button>
+                <button onclick="press(3)">3</button>
+
+                <button onclick="press(4)">4</button>
+                <button onclick="press(5)">5</button>
+                <button onclick="press(6)">6</button>
+
+                <button onclick="press(7)">7</button>
+                <button onclick="press(8)">8</button>
+                <button onclick="press(9)">9</button>
+
+                <button onclick="erase()">⌫</button>
+                <button onclick="press(0)">0</button>
+                <button onclick="unlock()">✔</button>
+
+            </div>
+
+            <p class="hint">
+                Hint : The date only we know ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- WEBSITE -->
+
+    <div id="main">
+
+        <header class="hero">
+
+            <h1>Happy Birthday N ❤️</h1>
+
+            <p>
+
+                You've unlocked someone's whole heart.
+
+            </p>
+
+            <button id="startBtn">
+                Open My Heart ❤️
+            </button>
+        </header>
+        <section class="netflix">
+
+            <h2>Continue Watching ❤️</h2>
+
+            <div class="movie-row">
+                <img src="photo1.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo2.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo3.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo4.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo5.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo6.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo7.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo8.jpeg" onclick="openPopup(this)" alt="">
+            </div>
+
+        </section>
+        <section class="netflix">
+
+            <h2>Continue Watching ❤️</h2>
+
+            <div class="movie-row">
+
+                <section class="netflix">
+
+
+                    <div class="movie-row">
+
+                        <img src="photo9.jpeg" onclick="openPopup(this)" alt="">
+                        <img src="photo10.jpeg" onclick="openPopup(this)" alt="">
+
+                        <img src="photo12.jpeg" onclick="openPopup(this)" alt="">
+                        <img src="photo13.jpeg" onclick="openPopup(this)" alt="">
+                        <img src="photo14.jpeg" onclick="openPopup(this)" alt="">
+
+                        <img src="photo16.jpeg" onclick="openPopup(this)" alt="">
+                        <img src="photo17.jpeg" onclick="openPopup(this)" alt="">
+                        <img src="photo18.jpeg" onclick="openPopup(this)" alt="">
+
+                    </div>
+                </section>
+
+            </div>
+
+        </section>
+
+        <section class="netflix">
+
+            <h2>Favorite Memories ❤️</h2>
+
+            <div class="movie-row">
+                <img src="photo2.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo4.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo5.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo7.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo9.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo16.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo17.jpeg" onclick="openPopup(this)" alt="">
+                <img src="photo18.jpeg" onclick="openPopup(this)" alt="">
+
+
+
+
+            </div>
+
+        </section>
+        <section id="letter">
+
+            <h2 class="letter-title">A Letter For You ❤️</h2>
+
+            <div class="envelope" onclick="openLetter()">
+
+                <div class="cover"></div>
+
+                <div class="paper">
+
+                    <div class="paper-top"></div>
+
+                    <div class="letter-content">
+
+                        <h3>My Dearest N ❤️</h3>
+
+                        <hr>
+
+                        <p id="typing"></p>
+
+                        <div class="signature">
+                            Forever Yours ❤️<br>
+                            Your Moti Bhens 🧿
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <section id="gift">
+
+            <h2>One Last Surprise For You... 🎁</h2>
+
+            <div class="gift-box" onclick="openGift()">
+
+                <div class="lid"></div>
+
+                <div class="box"></div>
+
+                <div class="ribbon-v"></div>
+
+                <div class="ribbon-h"></div>
+
+            </div>
+
+        </section>
+
+        <div id="surprise">
+
+            <h1>🎉 Happy Birthday Kale Kabutar ❤️</h1>
+
+            <h2>
+                I'll Love You To The Moon & Back 🌙 always
+            </h2>
+
+            <p>
+                Thank you for being my home.<br>
+                I love you forever. ❤️<br>
+                you are my everything. 🧿<br>
+                you are very special to me. 🧿<br>
+                my home, my love, my life, my everything. ❤️<br>
+            </p>
+
+        </div>
+
+        <audio id="song" loop>
+
+            <source src="birthday-website\bday\gehra hua.mp3" type="audio/mp3">
+
+        </audio>
+
+    </div>
+    <div id="popup" class="popup" onclick="closePopup()">
+        <img id="popupImg">
+    </div>
+    <script>
+        function openPopup(img) {
+            document.getElementById("popup").style.display = "flex";
+            document.getElementById("popupImg").src = img.src;
+        }
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    </script>
+
+    <script src="script.js"></script>
+    <div id="popup" class="popup">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <img id="popupImg">
+    </div>
+    <canvas id="fireworks"></canvas>
+
+    <section id="ending">
+
+        <div class="duck">
+
+            <div class="head">
+                <div class="eye left"></div>
+                <div class="eye right"></div>
+                <div class="beak"></div>
+            </div>
+
+            <div class="body">
+
+                <div class="wing"></div>
+
+                <div class="card">
+                    <p>
+                        MADE WITH<br>
+                        LOTSSSS OF LOVEEE<br>
+                        <span>YOUR BBYYYY ❤️</span>
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="theEnd">
+
+        <h1>THE END ❤️</h1>
+        <div class="stars">
+
+            <span style="left:2%;animation-duration:10s;">❤️</span>
+            <span style="left:8%;animation-duration:12s;">⭐</span>
+            <span style="left:15%;animation-duration:8s;">✨</span>
+            <span style="left:22%;animation-duration:14s;">❤️</span>
+            <span style="left:30%;animation-duration:11s;">⭐</span>
+            <span style="left:38%;animation-duration:9s;">✨</span>
+            <span style="left:45%;animation-duration:13s;">❤️</span>
+            <span style="left:52%;animation-duration:10s;">⭐</span>
+            <span style="left:60%;animation-duration:12s;">✨</span>
+            <span style="left:68%;animation-duration:9s;">❤️</span>
+            <span style="left:75%;animation-duration:14s;">⭐</span>
+            <span style="left:82%;animation-duration:11s;">✨</span>
+            <span style="left:90%;animation-duration:10s;">❤️</span>
+            <span style="left:96%;animation-duration:13s;">⭐</span>
+
+        </div>
+    </section>
+
+
+
+
+</body>
+
+</html>
